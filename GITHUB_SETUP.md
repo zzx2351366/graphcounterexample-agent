@@ -23,10 +23,12 @@
 
 ```bash
 cd C:/Users/Lenovo/Desktop/graph-counterexample-agent
-git remote add origin https://github.com/<你的用户名>/graph-counterexample-agent.git
+git remote add origin https://github.com/zzx2351366/graphcounterexample-agent.git
 git branch -M main
 git push -u origin main
 ```
+
+> 当前本地仓库已配置好以上 remote，分支为 `main`，已有 3 次提交；只需执行最后一行 `git push -u origin main`。首次推送时 Git Credential Manager 会弹出 GitHub 登录窗口，按提示用浏览器登录即可。
 
 如果推送时要求登录：
 - 弹窗里 Username 填 GitHub 用户名，Password 填 **Personal Access Token（PAT）**，不是网页登录密码。
